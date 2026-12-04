@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://johnraybergado.github.io/sitemap.xml
