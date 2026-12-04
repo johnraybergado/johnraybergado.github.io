@@ -1,0 +1,133 @@
+cv:
+  name: John Ray Bergado
+  label: Postdoctoral Researcher, Remote Sensing and Geospatial AI
+  location: Enschede, The Netherlands
+  summary: Researcher in remote sensing, photogrammetry, and machine learning for Earth observation, with academic and industry experience.
+  social_networks:
+    - network: GitHub
+      username: johnraybergado
+    - network: LinkedIn
+      username: johnraybergado
+
+  sections:
+    Experience:
+      - company: University of Twente
+        position: Postdoctoral Researcher
+        location: Enschede, The Netherlands
+        start_date: 2026-10
+        end_date: Present
+        highlights:
+          - Quality control and validation of vegetation structure and photosynthesis data products from ESA's FLEX mission.
+          - Validation method development, collaboration with mission partners, and algorithm support for field validation teams.
+      - company: University of Twente
+        position: Postdoctoral Researcher / Lecturer
+        location: Enschede, The Netherlands
+        start_date: 2022-02
+        end_date: 2026-01
+        highlights:
+          - Research on AI, drones, and remote sensing; published three research papers.
+          - Facilitated three MSc and two postgraduate courses; supervised three MSc theses.
+          - Co-examiner for the lectures given in MSc courses.
+      - company: NEO, Netherlands Geomatics & Earth Observation
+        position: Earth Observation and Geomatics Specialist
+        location: Amersfoort, The Netherlands
+        start_date: 2020-04
+        end_date: 2022-01
+        highlights:
+          - Technical lead and work package leader in four projects; software developer in 16 projects.
+          - Service manager for two internal tools; supervised one MSc internship.
+      - company: University of Twente
+        position: Assistant in Opleiding (AiO), Research Assistant
+        location: Enschede, The Netherlands
+        start_date: 2016-04
+        end_date: 2020-04
+        highlights:
+          - Research on deep learning for remote sensing; published ten research papers and a PhD dissertation.
+          - Assisted in teaching three MSc courses and supervising two MSc theses.
+      - company: Royal Melbourne Institute of Technology (RMIT)
+        position: Visiting Research Assistant
+        location: Melbourne, Australia
+        start_date: 2018-04
+        end_date: 2019-01
+        highlights:
+          - Nine-month Marie Skłodowska-Curie staff exchange on bushfire management.
+      - company: SRDP Consulting Inc.
+        position: Engineer
+        location: Quezon City, Philippines
+        start_date: 2013-06
+        end_date: 2014-08
+        highlights:
+          - Geodetic engineer and developer for mapping and information management system projects.
+      - company: University of the Philippines
+        position: Student Assistant
+        location: Quezon City, Philippines
+        start_date: 2012-12
+        end_date: 2013-05
+        highlights:
+          - Research project on 3D web-based GIS visualization.
+
+    Education:
+      - institution: University of Twente
+        location: Enschede, The Netherlands
+        area: Geoinformatics
+        studyType: PhD
+        start_date: 2016-04
+        end_date: 2020-04
+        highlights:
+          - "Thesis: End-to-end Predictive Models for Remote Sensing Applications (defended December 2020)."
+      - institution: University of Twente
+        location: Enschede, The Netherlands
+        area: Geoinformatics
+        studyType: MSc, with distinction
+        start_date: 2014-09
+        end_date: 2016-03
+        highlights:
+          - "Thesis: A deep feature learning approach to urban scene classification."
+      - institution: University of the Philippines Diliman
+        location: Quezon City, Philippines
+        area: Geodetic Engineering
+        studyType: BSc, magna cum laude
+        start_date: 2009-06
+        end_date: 2013-06
+
+    Awards:
+      - title: University of Twente Afstudeerprijs (Best MSc Thesis)
+        date: 2016
+        awarder: University of Twente
+      - title: Erasmus Mundus Mobility with Asia Scholarship
+        date: 2014
+        awarder: European Commission
+      - title: 3rd Place, Geodetic Engineer Licensure Examination
+        date: 2013
+        awarder: Professional Regulation Commission, Philippines
+      - title: Geodetic Engineering Departmental Scholarship
+        date: 2009
+        awarder: University of the Philippines Diliman
+
+    Certificates:
+      - name: University Teaching Qualification (UTQ)
+        date: 2026
+        issuer: University of Twente
+
+    Skills:
+      - name: Programming
+        keywords: [Python, SQL, R, JavaScript, Java, MATLAB, C, PHP]
+      - name: Machine learning
+        keywords: [PyTorch, TensorFlow, Keras, scikit-learn, OpenCV, MLflow]
+      - name: Geospatial and remote sensing
+        keywords: [QGIS, ArcGIS, ENVI, GDAL, GeoPandas, PostGIS, Google Earth Engine]
+      - name: Photogrammetry and 3D
+        keywords: [Pix4D, Agisoft Metashape, CloudCompare, SfM, MVS, LiDAR]
+      - name: Infrastructure
+        keywords: [AWS, Azure, Docker, Git, Apache Airflow, PostgreSQL]
+
+    Service:
+      - bullet: "Peer reviewer: ISPRS Journal of Photogrammetry and Remote Sensing; Communications Earth & Environment; PFG."
+
+    Languages:
+      - name: English
+        summary: Fluent
+      - name: Filipino
+        summary: Native
+      - name: Dutch
+        summary: Basic
