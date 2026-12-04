@@ -1,0 +1,4 @@
+{%- comment -%}Site owner's name with only the first letters of the first and middle names in bold (J R).{%- endcomment -%}
+<span class="font-weight-bold">{{ site.first_name | slice: 0 }}</span>{{ site.first_name | slice: 1, 100 }}
+{%- if site.middle_name %} <span class="font-weight-bold">{{ site.middle_name | slice: 0 }}</span>{{ site.middle_name | slice: 1, 100 }}{% endif %}
+{%- if site.last_name %} {{ site.last_name }}{% endif -%}
