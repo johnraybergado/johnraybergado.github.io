@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Agricultural monitoring
+title: agricultural monitoring
 description: Operational Earth observation for parcel-level agricultural monitoring.
 importance: 1
 category: industry

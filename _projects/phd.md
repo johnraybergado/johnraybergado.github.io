@@ -1,6 +1,6 @@
 ---
 layout: page
-title: End-to-end models for remote sensing
+title: end-to-end models for remote sensing
 description: PhD research on deep learning for aerial and satellite imagery.
 importance: 4
 category: research

@@ -9,7 +9,7 @@ nav_order: 4
 
 I hold the Dutch **University Teaching Qualification (UTQ)**, awarded by the University of Twente. It is a nationally recognized certificate of didactic competence for academic teaching staff at Dutch research universities.
 
-## Courses
+## courses
 
 | Course | Role | Years |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ I hold the Dutch **University Teaching Qualification (UTQ)**, awarded by the Uni
 
 Topics include machine learning, deep reinforcement learning, computer vision, autonomous systems, remote sensing, and geospatial analysis.
 
-## Thesis and internship supervision
+## thesis and internship supervision
 
 | Topic | Role | Years |
 | --- | --- | --- |

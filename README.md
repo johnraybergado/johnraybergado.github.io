@@ -12,6 +12,9 @@ Personal academic website of John Ray Bergado, built with
 | CV page | `_data/cv.yml` (also replace `assets/pdf/Bergado_CV.pdf`) |
 | Links | `_data/socials.yml` |
 
-`_layouts/about.liquid` and `_includes/header.liquid` are copies of the `al_folio_core` 1.0.15 theme files,
-changed only to bold the initials J and R (via `_includes/bold_initials_name.liquid`).
-When upgrading `al_folio_core`, re-copy them from the new version and reapply that change.
+Theme overrides (copies of gem files with one small change each; re-copy and reapply when upgrading the gem):
+
+- `_layouts/about.liquid`, `_includes/header.liquid` (`al_folio_core` 1.0.15): bold only the initials J and R,
+  via `_includes/bold_initials_name.liquid`.
+- `_includes/cv/render.liquid` (`al_folio_cv` 1.0.2): CV section headings in lowercase, matching the rest of the site.
+  Keep the section keys in `_data/cv.yml` capitalised; the template matches on them.

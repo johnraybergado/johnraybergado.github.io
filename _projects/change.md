@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Topographic change detection
+title: topographic change detection
 description: Automated change detection from very-high-resolution airborne imagery.
 importance: 2
 category: industry

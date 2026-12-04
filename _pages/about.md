@@ -20,7 +20,7 @@ My research sits where **remote sensing**, **photogrammetry**, and **machine lea
 
 Before that, I was an Earth Observation and Geomatics Specialist at NEO (Netherlands Geomatics & Earth Observation), where I built automated mapping and monitoring systems for agricultural and urban environments. I hold a PhD and an MSc in Geoinformatics from the University of Twente and a BSc in Geodetic Engineering from the University of the Philippines Diliman.
 
-### Research interests
+### research interests
 
 - Quality control, validation, and uncertainty of satellite data products
 - Photogrammetry, dense point cloud extraction, and 3D reconstruction from UAV imagery
